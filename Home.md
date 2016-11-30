@@ -28,18 +28,18 @@ While the server can be located a separate system, it is possible to implement
 both the server and client (chrome for example) on a POS terminal.
 
 The implementation is relatively simple:
-	- Download the code from this web site.
-	- Install PHP and MySQL on your server.
-	- Modify connectPOS.php to connect to your database.
-	- Create the POS database and associated tables using supplied script (createDB.php)
-	- Start your server and enter the web address of POS folder in your browser.
-	- Login to the management console using user=Admin and password=123456.
-	- Enter your company name and other options from the management console
-	- Enter your employees from the management console.
-	- Enter the products you want to track from the management console.
-	- Define the menu structure for your business from the management console
+- Download the code from this web site.
+- Install PHP and MySQL on your server.
+- Modify connectPOS.php to connect to your database.
+- Create the POS database and associated tables using supplied script (createDB.php)
+- Start your server and enter the web address of POS folder in your browser.
+- Login to the management console using user=Admin and password=123456.
+- Enter your company name and other options from the management console
+- Enter your employees from the management console.
+- Enter the products you want to track from the management console.
+- Define the menu structure for your business from the management console
 	
-A sample database is provided which can be loaded using sampleDB.php script;
-The sample system can be seen on http://www.pjoneil.net/POS It is refreshed 
-daily so you are free to try changes you want thru the management console.
+A sample database is provided which can be loaded using sampleDB.php script.
+
+The sample system can be seen on http://www.pjoneil.net/POS  It is refreshed daily so you are free to try changes you want thru the management console.
 	
