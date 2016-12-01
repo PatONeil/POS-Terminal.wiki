@@ -5,7 +5,7 @@ A php, MySQL and Browser implementation of a Point of Sale Terminal
 This POS System is designed for small businesses that want a simple Point of Sale(POS) system.
 It is licensed under the terms of the MIT License http://www.opensource.org/licenses/mit-license.php
 
-It does not do: 
+It does **not** do: 
    - Inventory management although it can track product sales 
    - time keeping or track tips for employees
    - support an integrated credit card reader although it tracks credit card sales.
